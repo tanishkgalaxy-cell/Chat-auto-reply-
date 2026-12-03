@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI Auto-Reply कंट्रोल पैनल"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchEnable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ऑटो-रिप्लाई चालू करें (5s Delay)"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnPermission"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Notification Access परमिशन दें"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etApiKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Gemini API Key यहाँ पेस्ट करें"
+            android:inputType="textPassword"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etDefaultInstruction"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="डिफ़ॉल्ट इंस्ट्रक्शन (सबके लिए)"
+            android:minLines="3"
+            android:gravity="top"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnSaveSettings"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. API Key और डिफ़ॉल्ट नियम सेव करें"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="खास व्यक्ति के लिए नियम जोड़ें"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etContactName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="कॉन्टैक्ट का नाम (जैसा नोटिफिकेशन में दिखता है)"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etContactRule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="यह कौन है और इससे कैसे बात करनी है?"
+            android:minLines="2"
+            android:gravity="top"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnAddContactRule"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="कॉन्टैक्ट नियम जोड़ें"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvSavedRules"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="सेव किए गए नियम यहाँ दिखेंगे..."
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>
